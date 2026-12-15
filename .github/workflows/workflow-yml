@@ -1,4 +1,4 @@
-name: workflow1-runs linux commands
+name: workflow1-runs my linux
 on: workflow_dispatch
 jobs:
    job1:
